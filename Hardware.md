@@ -14,9 +14,9 @@ Notes:
 
 Some photos to help with the SL sensor assembly:
 
-![IMG_8031](https://user-images.githubusercontent.com/19413243/134907614-a2b5b008-0f5a-4e33-960f-46e9990a428e.jpg)
-![IMG_8087](https://user-images.githubusercontent.com/19413243/134907635-ed87d542-b68d-466c-96cd-ea7c69de517d.jpg)
-![IMG_8110](https://user-images.githubusercontent.com/19413243/134907653-c611f018-4bec-40d8-bcc6-e827f05dcea5.jpg)
-![IMG_8118](https://user-images.githubusercontent.com/19413243/134907662-bfb799bd-87d9-4084-80e6-ab6e5880a420.jpg)
-![IMG_8180](https://user-images.githubusercontent.com/19413243/134907701-b81dce1a-4ee3-4625-8f8f-d64e3a8d3828.jpg)
-![IMG_8235](https://user-images.githubusercontent.com/19413243/134907710-7c8b6786-7fbf-4127-bc86-b4988136c37e.jpg)
+<img src="https://user-images.githubusercontent.com/19413243/134907614-a2b5b008-0f5a-4e33-960f-46e9990a428e.jpg" alt="drawing" width="500"/>
+<img src="https://user-images.githubusercontent.com/19413243/134907635-ed87d542-b68d-466c-96cd-ea7c69de517d.jpg" alt="drawing" width="500"/>
+<img src="https://user-images.githubusercontent.com/19413243/134907653-c611f018-4bec-40d8-bcc6-e827f05dcea5.jpg" alt="drawing" width="500"/>
+<img src="https://user-images.githubusercontent.com/19413243/134907701-b81dce1a-4ee3-4625-8f8f-d64e3a8d3828.jpg" alt="drawing" width="500"/>
+<img src="https://user-images.githubusercontent.com/19413243/134907662-bfb799bd-87d9-4084-80e6-ab6e5880a420.jpg" alt="drawing" width="500"/>
+<img src="https://user-images.githubusercontent.com/19413243/134907710-7c8b6786-7fbf-4127-bc86-b4988136c37e.jpg" alt="drawing" width="500"/>
