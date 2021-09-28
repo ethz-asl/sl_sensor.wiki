@@ -12,3 +12,5 @@ We need to upload the correct firmware onto the Versavis trigger board and Light
 
 1. Install the Lightcrafter 4500 GUI from [here](https://github.com/ethz-asl/lightcrafter_4500_gui), instructions provided in the README.
 2. Upload the DLPR350PROM_v4.1.0_with_calibration_patterns_25x16.bin file located in the _firmware_ folder. It contains the patterns required to perform calibration of the sensor.
+
+<img src="https://user-images.githubusercontent.com/19413243/135082737-d8f88c68-5495-4ee8-8098-0c7e7ed3994b.png" alt="drawing" width="1000"/>
