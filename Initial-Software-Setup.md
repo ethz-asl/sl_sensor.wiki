@@ -1,4 +1,4 @@
-We need to upload the correct firmware onto the Versavis trigger board and Lightcrafter 4500 before it is operational.
+We need to upload the correct firmware onto the Versavis trigger board and Lightcrafter 4500 before it is operational. For the steps below, connect the the SL Sensor to a USB3 port on your computer.
 
 # Versavis Setup
 
@@ -9,4 +9,7 @@ using the Visualization -> Image Viewer plugin see image stream from both camera
 
 <img src="https://user-images.githubusercontent.com/19413243/135077989-2c68df5f-f418-4f4d-8c07-634a1fde7eb9.png" alt="drawing" width="1000"/>
 
-# Uploading Initial Firmware onto Projector
+# Projector Setup
+
+1. Install the Lightcrafter 4500 GUI from [here](https://github.com/ethz-asl/lightcrafter_4500_gui), instructions provided in the README.
+2. Upload the DLPR350PROM_v4.1.0_with_calibration_patterns_25x16.bin file located in the _firmware_ folder. It contains the patterns required to perform calibration of the sensor.
