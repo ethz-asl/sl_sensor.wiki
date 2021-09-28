@@ -24,6 +24,8 @@ Note: If you decide to use a calibration target different from the one provided,
 
 # Calibration Sequence Acquisition GUI 
 
+<img src="https://user-images.githubusercontent.com/19413243/135107006-78e05c86-57a9-4a70-a39e-ac8ecf2881b7.png" alt="drawing" width="1000"/>
+
 # Calibration Sequence Acquisition Dos and Don'ts
 
 In order to achieve a good calibration of the system, pictures of the calibration target should be 1) taken at various angles 2) cover the edges and corners of both the camera and projector frame (as much as possible).
@@ -32,7 +34,13 @@ TODO: Insert image with some examples
 
 A good calibration sequence should look like this on the Calibration Sequence Acquisition GUI:
 
+<img src="https://user-images.githubusercontent.com/19413243/135107003-8c5872dd-5a36-4522-b5e5-fbcd421e634f.png" alt="drawing" width="1000"/>
+
 Examples of bad calibration sequences are shown below
+
+<img src="https://user-images.githubusercontent.com/19413243/135107001-8a41dcf2-6875-4feb-a93c-e8a58766f076.png" alt="drawing" width="1000"/>
+<img src="https://user-images.githubusercontent.com/19413243/135106999-9037dd8c-85d5-484c-b4dc-30cb6bd26c1e.png" alt="drawing" width="1000"/>
+<img src="https://user-images.githubusercontent.com/19413243/135106995-784b04f4-0539-4865-b1b7-0bf0dbdb1667.png" alt="drawing" width="1000"/>
 
 # Calibrate Primary Camera (Steps 1-2)
 
