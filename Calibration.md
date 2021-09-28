@@ -65,4 +65,16 @@ The steps to calibrate the secondary camera is similar to the one for the primar
 * If desired, visualise the calibration results\
  `roslaunch sl_sensor_calibration view_secondary_camera_calibration_residuals.launch` 
 
-# Experimental: Extrinsic Refinement Using Bundle Adjustment (Steps 5-7)
+# Experimental: Extrinsics Refinement Using Bundle Adjustment (Steps 5-7)
+* Initialise Versavis camera stream \
+ `roslaunch versavis dual_bf_mono_sls_versavis_run_versavis.launch`
+* Launch CSA GUI, save decoded images in the folder named _both_\
+`roslaunch sl_sensor_calibration acquire_calibration_sequences.launch save_filename:=both` 
+* Take calibration sequences using GUI where the both camera images can detect the calibration target. Terminate GUI when you are done.
+* Generate BA Problem file \
+`roslaunch sl_sensor_calibration prepare_bundle_adjustment.launch`
+* Read BA Problem file and run multi-cam BA. Results will be saved as _primary_camera_ba.xml_, _secondary_camera_ba.xml_ and _projector_ba.xml_. If you want to use them, remove the '_ba' at the end of their filenames , replacing the pre-BA paramter files \
+`roslaunch sl_sensor_calibration run_bundle_adjustment.launch`
+
+
+
