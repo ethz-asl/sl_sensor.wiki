@@ -1,4 +1,4 @@
-* Building the SL Sensor
+* SL Sensor build
   *  [Hardware](https://github.com/ethz-asl/sl_sensor/wiki/Hardware)
   *  [Wiring Schematics](https://github.com/ethz-asl/sl_sensor/wiki/Wiring-Schematics)
 * [Initial Software Setup](https://github.com/ethz-asl/sl_sensor/wiki/Initial-Software-Setup)
