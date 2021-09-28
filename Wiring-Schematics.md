@@ -4,6 +4,12 @@
 
 # Power Wiring Diagram
 
+<img src="https://user-images.githubusercontent.com/19413243/135052690-d8dc2ed5-d909-467b-9642-cc76c05bfe55.png" alt="drawing" width="800"/>
+
+Notes:
+* We use WAGO splicing connectors to help distribute power so we can easily connect/disconnect components mounted on the rear acrylic panel
+* You might want to add a JST connector between the ventilation fan its GND and 12V wiring for more convenient installation/removal 
+
 # Versavis Dip Switch Configuration
 
 # Camera Trigger Cable
