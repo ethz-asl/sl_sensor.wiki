@@ -4,12 +4,14 @@ As of now, calibration is done between each camera-projector pair separately. Th
 
 We also provide an additional step of using bundle adjustment (BA) to refine the calibration of the extrinsic parameters. However, this is still largely experimental and we have not verified that this leads to improved calibration accuracy.
 
-Summary of the calibration steps:
+Summary of the calibration steps
 1. Take calibration sequences where the calibration board can be seen by the primary camera and save the decoded images
 2. Calibrate the primary camera intrinsics, projector intrinsics and pri_camera-projector extrinsics
 3. Take calibration sequences where the calibration board can be seen by the secondary camera and save the decoded images
-4. Calibrate the secondary camera intrinsics, sec_camera-projector extrinsics while fixing the projector intrinsics to those estimated in step 2
-Multi-cam BA (experimental and optional)
+4. Calibrate the secondary camera intrinsics, sec_camera-projector extrinsics while fixing the projector intrinsics to those estimated in step 2\
+
+Multi-cam BA (experimental and optional) 
+
 5. Take calibration sequences where the calibration board can be seen by both primary and secondary camera. Save the decoded images
 6. Using decoded images, generate a BA problem file
 7. Refine calibration parameters using Multi-cam BA
