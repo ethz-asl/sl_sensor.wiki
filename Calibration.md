@@ -36,7 +36,7 @@ A good calibration sequence should look like this on the Calibration Sequence Ac
 
 <img src="https://user-images.githubusercontent.com/19413243/135107003-8c5872dd-5a36-4522-b5e5-fbcd421e634f.png" alt="drawing" width="1000"/>
 
-Examples of bad calibration sequences are shown below
+Examples of bad calibration sequences are shown below, with mitigation steps provided
 
 <img src="https://user-images.githubusercontent.com/19413243/135107001-8a41dcf2-6875-4feb-a93c-e8a58766f076.png" alt="drawing" width="1000"/>
 <img src="https://user-images.githubusercontent.com/19413243/135106999-9037dd8c-85d5-484c-b4dc-30cb6bd26c1e.png" alt="drawing" width="1000"/>
