@@ -7,7 +7,7 @@ Bill of materials can be found [here](https://docs.google.com/spreadsheets/d/1-f
 Sample CAD model build can be found [here](https://a360.co/3lWVBxQ)
 
 Notes:
-* The mounting holes for the Lightcrafter 4500 CAD from TI instruments was a bit different from the actual device and we did a but of tweaking of the hole position ourselves to get a good fit. It is advised to quickly prototype the base plate using a laser cutter with plywood before sending the plate for metal machining
+* The mounting holes for the Lightcrafter 4500 CAD from TI instruments were a bit different from the actual device and we did a but of tweaking of the hole position ourselves to get a good fit. It is advised to quickly prototype the base plate using a laser cutter with plywood before sending the plate for metal machining
 * The cameras are positioned such that the SL Sensor has a good camera-projector view overlap at 50cm. You would have to tweak the camera positioning based on your required working distance
 
 # Electronic Schematics
