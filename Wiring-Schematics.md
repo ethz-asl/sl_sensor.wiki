@@ -10,8 +10,6 @@ Notes:
 * We use WAGO splicing connectors to help distribute power so we can easily connect/disconnect components mounted on the rear acrylic panel
 * You might want to add a JST connector between the ventilation fan its GND and 12V wiring for more convenient installation/removal 
 
-# Versavis Dip Switch Configuration
-
 # Camera Trigger Cable
 
 <img src="https://user-images.githubusercontent.com/19413243/134934794-5ca9e093-3650-471a-afb6-160036094e58.png" alt="drawing" width="500"/>
@@ -21,3 +19,12 @@ Notes:
 <img src="https://user-images.githubusercontent.com/19413243/134931354-c79efb17-d56f-45b5-9c39-4a9802b988bc.png" alt="drawing" width="500"/>
 
 # IMU SPI Cable
+
+# Versavis Dip Switch Configuration
+
+## DIP Switch Settings Camera Supply
+
+For all 3 camera trigger interfaces, set to 3.3V
+
+## DIP Switch Settings Camera Mode
+<img src="https://user-images.githubusercontent.com/19413243/135055268-5f69c554-e959-4cfd-b021-75aed4f15436.png" alt="drawing" width="400"/>
