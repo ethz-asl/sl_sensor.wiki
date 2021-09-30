@@ -1,5 +1,15 @@
 We need to upload the correct firmware onto the Versavis trigger board and Lightcrafter 4500 before it is operational. For the steps below, connect the the SL Sensor to a USB3 port on your computer.
 
+# Notes on Udev Rules
+
+If your computer cannot detect the cameras, Versavis trigger board or projector, a possible problem is that you have not set up the udev rules for the devices.
+
+* For the camera, the Spinnaker installation should create the udev rule file.
+* For the Versavis, its README (which you will do in the next section) has steps to create the udev rule file.
+* For the Lightcrafter, we provide the udev file. It can be found in the udev_rules folder. Copy 99-lightcrafter.rules into the /etc/udev/rules.d folder of your computer.
+
+In the case of any issues, we provide sample udev files for the 3 devices that work for our system. Copy them into the /etc/udev/rules.d folder of your computer and then reboot your system for the changes to take effect.
+
 # Versavis Setup
 
 1. Follow the instructions on the [Versavis](https://github.com/ethz-asl/versavis) README, including uploading versavis.ino onto the board. In the devel/sl_sensor branch, the versavis_configuration.h has been specifically modified for the SL Sensor. Furthermore, we have changed a bit of the source code such that there is no handshaking ROS-Versavis performed if the topic name has "projector" in it since we are not expecting any images from the projector
