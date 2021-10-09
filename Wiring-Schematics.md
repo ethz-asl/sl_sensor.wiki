@@ -20,6 +20,8 @@ Notes:
 
 # IMU SPI Cable
 
+<img src="https://user-images.githubusercontent.com/19413243/136640301-f5d76b68-8856-472b-99eb-9dcf90c2f2e6.png" alt="drawing" width="500"/>
+
 # Versavis Dip Switch Configuration
 
 ## DIP Switch Settings Camera Supply
