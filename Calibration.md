@@ -8,7 +8,7 @@ Summary of the calibration steps
 1. Take calibration sequences where the calibration board can be seen by the primary camera and save the decoded images
 2. Calibrate the primary camera intrinsics, projector intrinsics and pri_camera-projector extrinsics
 3. Take calibration sequences where the calibration board can be seen by the secondary camera and save the decoded images
-4. Calibrate the secondary camera intrinsics, sec_camera-projector extrinsics while fixing the projector intrinsics to those estimated in step 2\
+4. Calibrate the secondary camera intrinsics, sec_camera-projector extrinsics while fixing the projector intrinsics to those estimated in step 2
 
 Multi-cam BA (experimental and optional) 
 
