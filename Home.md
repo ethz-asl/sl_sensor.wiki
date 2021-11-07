@@ -8,4 +8,4 @@ We recommend following the Wiki in the following sequence:
 5. Start [scanning](https://github.com/ethz-asl/sl_sensor/wiki/Scanning-with-the-SL-Sensor) with the SL Sensor
 
 Additional Information
-\* [ROS Diagrams](https://github.com/ethz-asl/sl_sensor/wiki/ROS-Diagrams)
+* [ROS Diagrams](https://github.com/ethz-asl/sl_sensor/wiki/ROS-Diagrams)
