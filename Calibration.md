@@ -30,9 +30,9 @@ Note: If you decide to use a calibration target different from the one provided,
 
 # Calibration Sequence Acquisition Dos and Don'ts
 
-In order to achieve a good calibration of the system, pictures of the calibration target should be 1) taken at various angles 2) cover the edges and corners of both the camera and projector frame (as much as possible).
+In order to achieve a good calibration of the system, pictures of the calibration target should be 1) taken at various angles 2) cover the edges and corners of both the camera and projector frame (as much as possible). Some examples of images taken for the top camera:
 
-TODO: Insert image with some examples
+<img src="https://user-images.githubusercontent.com/19413243/140638311-2749c326-c71e-404f-819b-500d0d46f50d.png" alt="drawing" width="800"/>
 
 A good calibration sequence should look like this on the Calibration Sequence Acquisition GUI:
 
