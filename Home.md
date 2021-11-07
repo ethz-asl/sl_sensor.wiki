@@ -6,3 +6,6 @@ We recommend following the Wiki in the following sequence:
 3. [Calibrate](https://github.com/ethz-asl/sl_sensor/wiki/Calibration) the SL Sensor
 4. [Generate and upload patterns](https://github.com/ethz-asl/sl_sensor/wiki/Generating-and-Uploading-Projector-Patterns) onto the projector  
 5. Start [scanning](https://github.com/ethz-asl/sl_sensor/wiki/Scanning-with-the-SL-Sensor) with the SL Sensor
+
+Additional Information
+\* [ROS Diagrams](https://github.com/ethz-asl/sl_sensor/wiki/ROS-Diagrams)
