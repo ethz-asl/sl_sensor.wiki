@@ -28,7 +28,7 @@ For colour scanning we use the top cam for triangulation and points are reprojec
 * Initialise Versavis camera stream (left cam rgb mode, top cam monochrome mode) \
 `roslaunch versavis dual_bf_colour_sls_versavis_run_versavis.launch`
 * In a separate terminal, start the colour reconstruction pipeline \
-`roslaunch sl_sensor psp_tpu_vertical_colour.launch`
+`roslaunch sl_sensor 2p1_tpu_vertical_colour.launch`
 
 # Scanning GUI
 
